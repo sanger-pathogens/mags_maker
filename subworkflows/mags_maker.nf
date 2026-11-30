@@ -59,11 +59,6 @@ workflow MAGS_MAKER {
             | collect
             | SUMMARY
 
-
-
-            METAWRAP_QC(reads_ch)
-            | set { ready_reads }
-
             break
 
         case "assembly":
